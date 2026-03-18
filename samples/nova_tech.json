@@ -1,0 +1,30 @@
+{
+    "applicant": {
+        "company_name": "Nova Tech Solutions Sp. z o.o.",
+        "nip": "5213987654",
+        "sector": "Software as a Service (B2B SaaS)",
+        "years_operating": 3,
+        "employees": 18,
+        "registered_address": "ul. Złota 59, 00-120 Warszawa, Poland"
+    },
+    "loan_request": {
+        "amount_pln": 400000.0,
+        "purpose": "Working capital facility to fund a 6-month sales & marketing push ahead of Series A fundraise; covers headcount, digital advertising, and trade show presence",
+        "term_months": 36
+    },
+    "financials": {
+        "revenue": 1600000.0,
+        "ebitda": 480000.0,
+        "net_profit": 318000.0,
+        "total_debt": 200000.0,
+        "total_equity": 580000.0,
+        "current_assets": 720000.0,
+        "current_liabilities": 190000.0
+    },
+    "qualitative": {
+        "existing_client": false,
+        "repayment_history": "No prior credit history with this bank. Company has a clean record on one small trade-finance line with mBank (PLN 80,000, fully repaid ahead of schedule in 2024).",
+        "collateral": "Assignment of receivables from top-3 enterprise clients (ARR PLN 640,000); no hard asset collateral offered",
+        "guarantor": "Anna Kowalczyk (CEO & 60% shareholder, personal guarantee up to PLN 400,000)"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "applicant": {
+        "company_name": "Kowalski Logistyka Sp. z o.o.",
+        "nip": "7821456903",
+        "sector": "Transport and Logistics",
+        "years_operating": 6,
+        "employees": 42,
+        "registered_address": "ul. Przemysłowa 18, 61-021 Poznań, Poland"
+    },
+    "loan_request": {
+        "amount_pln": 850000.0,
+        "purpose": "Fleet expansion — purchase of 6 refrigerated HGV units to service new cold-chain contracts in Germany and Czech Republic",
+        "term_months": 60
+    },
+    "financials": {
+        "revenue": 4200000.0,
+        "ebitda": 420000.0,
+        "net_profit": 178000.0,
+        "total_debt": 2100000.0,
+        "total_equity": 750000.0,
+        "current_assets": 980000.0,
+        "current_liabilities": 820000.0
+    },
+    "qualitative": {
+        "existing_client": true,
+        "repayment_history": "One 30-day late payment recorded in Q3 2023 on an existing equipment lease; all other obligations serviced on time. No defaults or restructurings.",
+        "collateral": "Charge over 6 new HGV units (estimated residual value PLN 680,000 after 5 years); personal guarantee of sole shareholder Marek Kowalski",
+        "guarantor": "Marek Kowalski (sole shareholder, personal net worth est. PLN 1,200,000)"
+    }
+}

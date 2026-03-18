@@ -1,0 +1,27 @@
+{
+    "_comment": "Retail / personal borrower — business financial fields are omitted. Personal income fields (annual_income, monthly_expenses, personal_assets) are used instead. total_debt reflects existing personal liabilities.",
+    "applicant": {
+        "company_name": "Jan Wiśniewski",
+        "pesel": "85041512345",
+        "sector": "Manufacturing (employed — CNC machine operator, Fiat Auto Poland S.A.)",
+        "years_operating": 8,
+        "registered_address": "ul. Różana 7/3, 43-300 Bielsko-Biała, Poland"
+    },
+    "loan_request": {
+        "amount_pln": 120000.0,
+        "purpose": "Home renovation — full kitchen and bathroom refurbishment plus roof insulation upgrade on owner-occupied flat",
+        "term_months": 84
+    },
+    "financials": {
+        "total_debt": 35000.0,
+        "annual_income": 78000.0,
+        "monthly_expenses": 3200.0,
+        "personal_assets": 245000.0
+    },
+    "qualitative": {
+        "existing_client": true,
+        "repayment_history": "Clean record — active current account holder for 9 years. Existing car loan (PLN 35,000) serviced without a single missed payment. No defaults, CCJs, or credit bureau flags.",
+        "collateral": "No hard collateral offered; personal liability only",
+        "guarantor": "None"
+    }
+}

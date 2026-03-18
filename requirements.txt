@@ -1,0 +1,7 @@
+openai
+python-dotenv
+python-docx
+pydantic
+streamlit
+fastapi
+"uvicorn[standard]"
